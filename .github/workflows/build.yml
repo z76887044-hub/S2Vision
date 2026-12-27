@@ -16,5 +16,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: S2Vision-apk
+          
           path: app/build/outputs/apk/debug/*.apk
 
